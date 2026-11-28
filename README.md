@@ -1,6 +1,6 @@
 # Hi, I'm Rajesh 👋
 
-Security engineer with 10+ years of experience across detection engineering, incident response, application security and vulnerability research.
+I enjoy understanding how systems work under the hood and applying that knowledge to make software more secure. I have had the opportunity to work across multiple cybersecurity domains, including application security, Linux/macOS security, detection engineering, and digital forensics & incident response.
 
 🌐 [rajeshp.com](https://www.rajeshp.com) · 💼 [LinkedIn](https://www.linkedin.com/in/rajesh0/) · 📝 [Posts](https://www.rajeshp.com/posts/) · 🛠️ [Tools](https://www.rajeshp.com/tools/)
 
